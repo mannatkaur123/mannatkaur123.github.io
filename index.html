@@ -26,8 +26,6 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:56px;align-items:center}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:40px}
 .four{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:32px}
-.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:64px;align-items:center}
-.portrait{width:100%;height:auto;max-height:68vh;aspect-ratio:4/5;object-fit:cover;border-radius:6px;display:block;justify-self:end}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px}
 .rule{border-top:1.5px solid var(--ink);padding-top:16px}
 .dark{background:var(--ink);color:#F2F1EE}
@@ -67,8 +65,6 @@ body.on-dark .top,body.on-dark .dots,body.on-dark .count{color:#fff}
   .top nav{gap:16px;font-size:14px}
   .dots,.count{display:none}
   .big-num{font-size:80px!important}
-  .hero{grid-template-columns:1fr;gap:28px}
-  .portrait{order:-1;width:150px;max-height:none;justify-self:start}
 }
 </style>
 </head>
@@ -109,14 +105,13 @@ const LINKS = {
 <main class="scroller" id="scroller">
 
 <section id="s0" class="slide" data-name="Intro">
-  <div class="in hero">
-    <div>
-      <p class="rv" style="font-size:16px;font-weight:500;margin-bottom:28px;color:var(--muted)">Computing Science + Business, University of Alberta</p>
-      <h1 class="serif rv d1" style="font-size:clamp(46px,min(6.2vw,12vh),104px);line-height:.98;margin-bottom:36px">It started with data. <em style="color:var(--accent)">Then I taught it to do the work.</em></h1>
-      <p class="rv d2" style="font-size:19px;max-width:560px;color:var(--body);margin-bottom:20px">Hi, I'm Harmannat. I find the patterns hiding in business data, then build AI automations that act on them every day, with a person approving anything that goes out.</p>
-      <p class="rv d2" style="font-size:15px;color:var(--muted)">Edmonton, AB · Available for a winter internship</p>
+  <div class="in">
+    <p class="rv" style="font-size:16px;font-weight:500;margin-bottom:28px;color:var(--muted)">Computing Science + Business, University of Alberta</p>
+    <h1 class="serif rv d1" style="font-size:clamp(48px,min(8.4vw,13vh),124px);line-height:.98;margin-bottom:36px;max-width:1000px">It started with data. <em style="color:var(--accent)">Then I taught it to do the work.</em></h1>
+    <div class="rv d2" style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end;justify-content:space-between">
+      <p style="font-size:19px;max-width:560px;color:var(--body)">I find the patterns hiding in business data, then build AI automations that act on them every day, with a person approving anything that goes out.</p>
+      <p style="font-size:15px;color:var(--muted)">Edmonton, AB<br>Available for a winter internship</p>
     </div>
-    <img class="portrait rv d1" src="photo.jpg" alt="Harmannat Kaur" width="720" height="900" onerror="this.remove()">
   </div>
 </section>
 
