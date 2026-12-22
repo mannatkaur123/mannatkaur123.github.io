@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harmannat Kaur | AI &amp; Data Automation</title>
+<meta name="description" content="Computing Science student at the University of Alberta building AI automations from business data: an AI accounts receivable copilot, an AI inbox assistant, and more.">
+<meta property="og:title" content="Harmannat Kaur | AI & Data Automation">
+<meta property="og:description" content="It started with data. Then I taught it to do the work.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232B3FE0'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='white'%3Ehk%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<style>
+:root{--accent:#2B3FE0;--ink:#121212;--paper:#FBFBF9;--muted:#55555C;--body:#35353A}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}a:hover{opacity:.75}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-0.01em}
+.scroller{height:100vh;height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory}
+.slide{min-height:100vh;min-height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;align-items:center;padding:110px 0 80px}
+.in{width:100%;max-width:1160px;margin:0 auto;padding:0 48px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:56px;align-items:center}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:40px}
+.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:32px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px}
+.rule{border-top:1.5px solid var(--ink);padding-top:16px}
+.dark{background:var(--ink);color:#F2F1EE}
+.blue{background:var(--accent);color:#fff}
+.small{font-size:14px;color:var(--muted)}
+.dark .small{color:#A8A8AE}
+.shot{width:100%;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#D5D9E6}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.btn{display:inline-block;padding:15px 28px;border-radius:4px;text-decoration:none;font-weight:600}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-ghost{border:1.5px solid currentColor;padding:13.5px 26px}
+p{margin:0}
+h1,h2,h3{margin:0}
+/* header, dots, counter */
+.top{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:28px 48px;transition:color .4s;pointer-events:none}
+.top a{pointer-events:auto;text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:28px;font-size:15px;font-weight:500}
+.dots{position:fixed;right:28px;top:50%;transform:translateY(-50%);z-index:10;display:flex;flex-direction:column;gap:2px}
+.dots button{width:28px;height:28px;padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;color:inherit}
+.dots span{display:block;width:8px;height:8px;border-radius:50%;border:1.5px solid currentColor;transition:all .3s}
+.dots button[aria-current="true"] span{width:12px;height:12px;background:currentColor}
+.count{position:fixed;left:48px;bottom:28px;z-index:10;font-size:13px;font-weight:500;letter-spacing:.04em;transition:color .4s}
+body.on-dark .top,body.on-dark .dots,body.on-dark .count{color:#fff}
+/* reveal */
+.rv{transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.armed .slide:not(.seen) .rv{opacity:0;transform:translateY(36px)}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:no-preference){.scroller{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){.rv{transition:none!important}}
+@media (max-height:780px){.count{display:none}.slide{padding:96px 0 48px}}
+@media (max-width:760px){
+  .scroller{scroll-snap-type:y proximity}
+  .slide{padding:100px 0 64px}
+  .in{padding:0 24px}
+  .top{padding:20px 24px;background:var(--paper);color:var(--ink)!important}
+  .top nav{gap:16px;font-size:14px}
+  .dots,.count{display:none}
+  .big-num{font-size:80px!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+  YOUR LINKS: paste each link between the quotes.
+  Any link left empty is hidden automatically, so the site never
+  shows a broken button.
+============================================================= -->
+<script>
+const LINKS = {
+  linkedin:    "https://www.linkedin.com/in/harmannat-kaur-934532224",   // https://www.linkedin.com/in/...
+  github:      "https://github.com/mannatkaur123",   // https://github.com/yourname
+  resume:      "resume.pdf",   // Google Drive link to your PDF, or "resume.pdf" if you add the file to this folder
+  arRepo:      "https://github.com/mannatkaur123/ai-ar-copilot",   // GitHub repo: AI AR Copilot
+  arDemo:      "https://youtu.be/iD6P85XRZ9E",   // YouTube / Loom demo: AI AR Copilot
+  inboxRepo:   "https://github.com/mannatkaur123/ai-inbox-assistant",   // GitHub repo: AI Inbox Assistant
+  inboxDemo:   "",   // YouTube / Loom demo: AI Inbox Assistant (optional)
+  healthRepo:  "https://github.com/mannatkaur123/canada-health-access",   // GitHub repo: Healthcare Access & Wait Times
+  retailRepo:  "https://github.com/mannatkaur123/retail-sales-analysis",   // GitHub repo: Retail Analytics
+  lotteryRepo: ""    // GitHub repo: Events Lottery (optional)
+};
+</script>
+
+<header class="top">
+  <a href="#s0" class="serif" style="font-size:26px">Harmannat Kaur</a>
+  <nav aria-label="Main">
+    <a href="#s2">Work</a>
+    <a href="#s6">Experience</a>
+    <a href="#s7">Resume</a>
+    <a href="#s8">Contact</a>
+  </nav>
+</header>
+<div class="dots" aria-label="Pages"></div>
+<div class="count" aria-hidden="true"></div>
+
+<main class="scroller" id="scroller">
+
+<section id="s0" class="slide" data-name="Intro">
+  <div class="in">
+    <p class="rv" style="font-size:16px;font-weight:500;margin-bottom:28px;color:var(--muted)">Computing Science + Business, University of Alberta</p>
+    <h1 class="serif rv d1" style="font-size:clamp(48px,min(8.4vw,13vh),124px);line-height:.98;margin-bottom:36px;max-width:1000px">It started with data. <em style="color:var(--accent)">Then I taught it to do the work.</em></h1>
+    <div class="rv d2" style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end;justify-content:space-between">
+      <p style="font-size:19px;max-width:560px;color:var(--body)">I find the patterns hiding in business data, then build AI automations that act on them every day, with a person approving anything that goes out.</p>
+      <p style="font-size:15px;color:var(--muted)">Edmonton, AB<br>Available for a winter internship</p>
+    </div>
+  </div>
+</section>
+
+<section id="s1" class="slide dark" data-name="Where it started" data-dark>
+  <div class="in">
+    <p class="rv small" style="font-size:15px;margin-bottom:20px">Where it started</p>
+    <h2 class="serif rv d1" style="font-size:clamp(38px,5vw,68px);line-height:1.04;margin-bottom:64px;max-width:920px">One late-payment pattern changed how I think about data.</h2>
+    <div class="three rv d2">
+      <div><p class="serif" style="font-size:40px;margin-bottom:8px;color:#8C9BFF">2023</p><p style="color:#D6D6DA">As a data analyst at a cable company in Delhi, I digitized 1,000+ paper accounts and spotted a recurring late-payment pattern. The process change it led to cut late payments in half.</p></div>
+      <div><p class="serif" style="font-size:40px;margin-bottom:8px;color:#8C9BFF">2025</p><p style="color:#D6D6DA">At the U of A I went deep on machine learning, search and information retrieval. But every analysis still ended the same way: someone had to act on it by hand.</p></div>
+      <div><p class="serif" style="font-size:40px;margin-bottom:8px;color:#8C9BFF">2026</p><p style="color:#D6D6DA">So I asked: what if the analysis ran itself, wrote the report, and drafted the follow-ups? That became the two projects on the next pages.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="s2" class="slide blue" data-name="AR Copilot" data-dark>
+  <div class="in cols">
+    <div>
+      <p class="serif rv big-num" style="font-size:120px;line-height:.8;margin-bottom:24px">01</p>
+      <h2 class="serif rv d1" style="font-size:clamp(40px,5vw,72px);line-height:1;margin-bottom:28px">AI Accounts Receivable Copilot</h2>
+      <p class="rv d2" style="font-size:18px;margin-bottom:20px;max-width:520px">Small businesses lose hours every week working out who owes them money and writing awkward reminder emails.</p>
+      <p class="rv d2" style="font-size:18px;margin-bottom:28px;max-width:520px">This system reads the invoice sheet, finds where the money is stuck, writes the report and drafts every follow-up. The owner just reviews and clicks send.</p>
+      <div class="rv d3" style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center">
+        <a class="btn btn-light" data-link="arDemo" target="_blank" rel="noopener">▶ Watch the demo</a>
+        <a data-link="arRepo" target="_blank" rel="noopener" style="font-weight:600">View on GitHub ↗</a>
+      </div>
+    </div>
+    <div class="shot rv d3" style="background:rgba(255,255,255,.14)"><img src="https://raw.githubusercontent.com/mannatkaur123/ai-ar-copilot/main/screenshots/report-email.png" alt="The weekly accounts receivable report email with KPIs, chart and unpaid invoice table" onerror="this.parentElement.remove()"></div>
+  </div>
+</section>
+
+<section id="s3" class="slide" data-name="How it works">
+  <div class="in">
+    <p class="rv small" style="font-size:15px;margin-bottom:16px">01 — How it works</p>
+    <div class="four rv d1" style="margin-bottom:56px">
+      <div class="rule"><p class="serif" style="font-size:30px;margin-bottom:6px">Read</p><p style="font-size:15px;color:var(--body)">Every Monday at 8am it pulls every invoice from Google Sheets.</p></div>
+      <div class="rule"><p class="serif" style="font-size:30px;margin-bottom:6px">Calculate</p><p style="font-size:15px;color:var(--body)">JavaScript works out what's outstanding, how overdue it is, and who owes the most.</p></div>
+      <div class="rule"><p class="serif" style="font-size:30px;margin-bottom:6px">Report</p><p style="font-size:15px;color:var(--body)">An LLM writes the summary, emailed with a chart and a CSV of every unpaid invoice.</p></div>
+      <div class="rule"><p class="serif" style="font-size:30px;margin-bottom:6px">Follow up</p><p style="font-size:15px;color:var(--body)">Invoices 30+ days late get a personal reminder draft, firmer the older they are.</p></div>
+    </div>
+    <div class="cols rv d2" style="align-items:start">
+      <div>
+        <h3 class="serif" style="font-size:34px;margin-bottom:16px">Why I built it this way</h3>
+        <p style="margin-bottom:12px"><strong>Code does the math, AI does the words.</strong> The model only sees final numbers, so it can't invent a total.</p>
+        <p style="margin-bottom:12px"><strong>A person sends every customer email.</strong> Reminders wait in Gmail Drafts.</p>
+        <p style="margin-bottom:20px"><strong>A chat agent with guardrails.</strong> Ask "who hasn't paid?" and it answers, but it can only ever email the owner.</p>
+        <p class="small">n8n · OpenAI API · JavaScript · Google Sheets &amp; Gmail APIs</p>
+      </div>
+      <div>
+        <p class="small" style="margin-bottom:12px">One run on a 30-invoice sample</p>
+        <div class="two">
+          <div><p class="serif" style="font-size:56px;line-height:1">$14,915</p><p class="small" style="margin-top:4px">outstanding, to the dollar</p></div>
+          <div><p class="serif" style="font-size:56px;line-height:1">19</p><p class="small" style="margin-top:4px">unpaid invoices, 15 overdue</p></div>
+          <div><p class="serif" style="font-size:56px;line-height:1">9</p><p class="small" style="margin-top:4px">reminders drafted</p></div>
+          <div><p class="serif" style="font-size:56px;line-height:1">0</p><p class="small" style="margin-top:4px">sent without review</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s4" class="slide" data-name="Inbox Assistant" style="background:#E9EBF2">
+  <div class="in cols">
+    <div class="shot rv"><img src="https://raw.githubusercontent.com/mannatkaur123/ai-inbox-assistant/main/screenshots/inbox-labels.png" alt="Gmail inbox with AI priority labels and a drafted reply" onerror="this.parentElement.remove()"></div>
+    <div>
+      <p class="serif rv big-num" style="font-size:120px;line-height:.8;margin-bottom:24px;color:var(--accent)">02</p>
+      <h2 class="serif rv d1" style="font-size:clamp(40px,5vw,72px);line-height:1;margin-bottom:24px">AI Inbox Assistant</h2>
+      <p class="rv d2" style="font-size:18px;margin-bottom:16px">Once the copilot worked, I pointed the same idea at my own inbox.</p>
+      <p class="rv d2" style="margin-bottom:12px">Each new email is sorted into Urgent, Needs Reply, FYI or Low within a minute. Anything that needs an answer gets a short reply drafted right in the thread, with [placeholders] where it would otherwise have to guess. A 7am digest tells me what needs me today.</p>
+      <p class="rv d3" style="margin-bottom:20px"><strong>It never sends on its own.</strong> The AI writes; I decide.</p>
+      <div class="rv d3" style="display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center">
+        <span class="small" style="color:#4A4F60">n8n · Gmail API · LLM structured output · prompt design</span>
+        <a data-link="inboxDemo" target="_blank" rel="noopener" style="font-weight:600">▶ Demo</a>
+        <a data-link="inboxRepo" target="_blank" rel="noopener" style="font-weight:600">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s5" class="slide" data-name="Other work">
+  <div class="in">
+    <h2 class="serif rv" style="font-size:clamp(38px,5vw,64px);margin-bottom:48px">Other things I've built</h2>
+    <div class="cols rv d1" style="gap:40px 64px;align-items:start">
+      <div class="rule"><h3 class="serif" style="font-size:30px;margin-bottom:8px">Healthcare Access &amp; Wait Times in Canada</h3><p style="margin-bottom:8px;color:var(--body)">Merged 3 CIHI and Statistics Canada sources into one 49-region dataset, then built a Power BI model and map. The surprise: doctor supply barely tracks wait times (r = −0.18).</p><p class="small">Python · Power BI · 2026 <a data-link="healthRepo" target="_blank" rel="noopener">· GitHub ↗</a></p></div>
+      <div class="rule"><h3 class="serif" style="font-size:30px;margin-bottom:8px">Retail Analytics &amp; Revenue Optimization</h3><p style="margin-bottom:8px;color:var(--body)">Cleaned 1M+ noisy retail records, trained Random Forest and Gradient Boosting demand models, and tested pricing with Welch's t-test.</p><p class="small">Python · scikit-learn · Tableau · 2026 <a data-link="retailRepo" target="_blank" rel="noopener">· GitHub ↗</a></p></div>
+      <div class="rule"><h3 class="serif" style="font-size:30px;margin-bottom:8px">Events Lottery System</h3><p style="margin-bottom:8px;color:var(--body)">Front-end and back-end features for an Android ticketing app, shipped through an Azure DevOps CI/CD pipeline.</p><p class="small">Java · SQL · REST APIs · 2024 <a data-link="lotteryRepo" target="_blank" rel="noopener">· GitHub ↗</a></p></div>
+      <div class="rule"><h3 class="serif" style="font-size:30px;margin-bottom:8px">Multi-Agent Pathfinding</h3><p style="margin-bottom:8px;color:var(--body)">A* search with custom heuristics, coordinating agents so they reach their goals without colliding.</p><p class="small">Python · AI search · 2025</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="s6" class="slide dark" data-name="Experience" data-dark>
+  <div class="in">
+    <h2 class="serif rv" style="font-size:clamp(38px,5vw,64px);margin-bottom:40px">Experience</h2>
+    <div class="rv d1">
+      <div style="display:flex;flex-wrap:wrap;gap:6px 40px;padding:24px 0;border-top:1px solid #3A3A40"><p class="small" style="flex:1 1 200px;font-size:16px">2024 – 2025</p><div style="flex:999 1 480px"><h3 class="serif" style="font-size:28px;margin-bottom:4px">Software Developer, Space Exploration Alberta Robotics</h3><p style="color:#D6D6DA">Operator apps on the front end, then ROS2 packages with MoveIt2 planning for a rover's drive, GPS and 6-DOF arm, built for the Canadian International Rover Challenge.</p></div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px 40px;padding:24px 0;border-top:1px solid #3A3A40"><p class="small" style="flex:1 1 200px;font-size:16px">2023 – 2024</p><div style="flex:999 1 480px"><h3 class="serif" style="font-size:28px;margin-bottom:4px">Business Data &amp; Operations Analyst, 7 Star Cable Vision</h3><p style="color:#D6D6DA">Automated customer data workflows in Python and SQL (lookup time down 60%), found the pattern that cut late payments 50%, and built churn models and Tableau dashboards.</p></div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px 40px;padding:24px 0;border-top:1px solid #3A3A40;border-bottom:1px solid #3A3A40"><p class="small" style="flex:1 1 200px;font-size:16px">2025 – now</p><div style="flex:999 1 480px"><h3 class="serif" style="font-size:28px;margin-bottom:4px">Sales Associate &amp; Key Holder, Northern Reflections</h3><p style="color:#D6D6DA">Train new staff, solve technical and customer issues, and reconcile sales data every shift.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="s7" class="slide" data-name="Education">
+  <div class="in cols" style="align-items:start">
+    <div class="rv">
+      <h2 class="serif" style="font-size:clamp(38px,5vw,64px);margin-bottom:24px">Education</h2>
+      <p style="font-size:19px;font-weight:600;margin-bottom:4px">B.Sc. Computing Science, Minor in Business</p>
+      <p style="margin-bottom:20px;color:var(--body)">University of Alberta, Science Internship Program (Co-op). Expected 2028.</p>
+      <p style="margin-bottom:32px;color:var(--muted)">Machine Learning I &amp; II, Reinforcement Learning, Search and Planning in AI, Information Retrieval, Software Engineering, Database Management, Responsible Data Science &amp; AI</p>
+      <a class="btn btn-dark" data-link="resume" target="_blank" rel="noopener">Download resume (PDF)</a>
+    </div>
+    <div class="rv d1">
+      <h2 class="serif" style="font-size:clamp(38px,5vw,64px);margin-bottom:24px">Toolkit</h2>
+      <p style="margin-bottom:14px"><strong>Languages</strong><br>Python, JavaScript, Java, C++, C, SQL, HTML/CSS</p>
+      <p style="margin-bottom:14px"><strong>AI &amp; automation</strong><br>n8n, LLM APIs, Claude, Gemini, PyTorch, scikit-learn, pandas</p>
+      <p style="margin-bottom:14px"><strong>Web &amp; backend</strong><br>REST APIs, JSON, relational databases, Android, ROS2</p>
+      <p><strong>Tools</strong><br>Git, Azure DevOps CI/CD, AWS, Databricks, Tableau, Power BI</p>
+    </div>
+  </div>
+</section>
+
+<section id="s8" class="slide blue" data-name="Contact" data-dark>
+  <div class="in">
+    <h2 class="serif rv" style="font-size:clamp(48px,7.4vw,110px);line-height:1;margin-bottom:32px;max-width:1000px">Got a workflow that should <em>run itself?</em></h2>
+    <p class="rv d1" style="font-size:19px;margin-bottom:40px;max-width:600px">I'm looking for a winter internship in AI, software or data, remote or in Edmonton.</p>
+    <div class="rv d2" style="display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;font-size:18px;font-weight:500">
+      <a class="btn btn-light" href="mailto:harmannatkaur121@gmail.com">harmannatkaur121@gmail.com</a>
+      <a data-link="linkedin" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a data-link="github" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <p class="rv d3" style="margin-top:56px;font-size:13px;opacity:.7">© 2027 Harmannat Kaur</p>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function () {
+  // Fill links; hide any left empty.
+  document.querySelectorAll('[data-link]').forEach(function (a) {
+    var url = (LINKS[a.dataset.link] || '').trim();
+    if (url) a.href = url; else a.remove();
+  });
+
+  var scroller = document.getElementById('scroller');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var dotsBox = document.querySelector('.dots');
+  var count = document.querySelector('.count');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Dots
+  var dots = slides.map(function (s, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Go to ' + s.dataset.name);
+    b.appendChild(document.createElement('span'));
+    b.addEventListener('click', function () {
+      scroller.scrollTo({ top: s.offsetTop, behavior: reduce.matches ? 'auto' : 'smooth' });
+    });
+    dotsBox.appendChild(b);
+    return b;
+  });
+
+  // Reveal animation (only when motion is allowed)
+  slides[0].classList.add('seen');
+  if (!reduce.matches) document.body.classList.add('armed');
+  reduce.addEventListener && reduce.addEventListener('change', function (e) {
+    document.body.classList.toggle('armed', !e.matches);
+  });
+
+  function update() {
+    var top = scroller.scrollTop, h = scroller.clientHeight, active = 0;
+    slides.forEach(function (s, i) {
+      if (s.offsetTop <= top + h * 0.5) active = i;
+      if (s.offsetTop <= top + h * 0.8) s.classList.add('seen');
+    });
+    dots.forEach(function (d, i) { d.setAttribute('aria-current', i === active ? 'true' : 'false'); });
+    document.body.classList.toggle('on-dark', slides[active].hasAttribute('data-dark'));
+    count.textContent = String(active + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0') + '   ' + slides[active].dataset.name;
+  }
+  scroller.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+</body>
+</html>
